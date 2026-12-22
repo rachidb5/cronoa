@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "createdAt": 1797878792678,
+  "startDay": 1797822000000,
+  "expiresAt": 1798483592678,
+  "subjects": [],
+  "slots": {
+    "0-noite": {
+      "text": "Contabilidade Geral - CPC (topico 14) e tributario (4 - Princípios Tributários da Legalidade e da Irretroatividade III)",
+      "subjectId": null,
+      "done": false
+    },
+    "1-manha": {
+      "text": "Português (até terminar pontuação) e Operações com conjuntos",
+      "subjectId": null,
+      "done": false
+    },
+    "1-tarde": {
+      "text": "Terminar Principios tributarios",
+      "subjectId": null,
+      "done": false
+    },
+    "3-manha": {
+      "text": "Questões pontuação V e IV",
+      "subjectId": null,
+      "done": false
+    },
+    "1-noite": {
+      "text": "Principios tributarios final/ analytics / fabric - questões CPC",
+      "subjectId": null,
+      "done": false
+    }
+  },
+  "startHour": 7,
+  "endHour": 23,
+  "pomodoros": 0,
+  "view": "periods",
+  "updatedAt": 1797959769696
+}
